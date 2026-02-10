@@ -1,0 +1,160 @@
+{
+  "book_id": "climate_conscious_mythopoeic_exile_diaspora",
+  "title": "The Silt-Walker's Seep",
+  "tagline": "In a world of dust and exile, a new myth is growing from the poisoned ground.",
+  "target_words": 70000,
+  "actual_words": 67517,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Exile as an Act of Faith",
+    "The Myth of Regeneration",
+    "Diaspora as a Living Network",
+    "Memory vs. Hope in a Broken World"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Stain on the Silt",
+      "words": 2800
+    },
+    {
+      "ch": 2,
+      "title": "The Scent of Betrayal",
+      "words": 2700
+    },
+    {
+      "ch": 3,
+      "title": "Council of the Exiled",
+      "words": 2600
+    },
+    {
+      "ch": 4,
+      "title": "The First Synapse",
+      "words": 2900
+    },
+    {
+      "ch": 5,
+      "title": "Kael's Burden",
+      "words": 2750
+    },
+    {
+      "ch": 6,
+      "title": "Finn's Vision",
+      "words": 2650
+    },
+    {
+      "ch": 7,
+      "title": "Marin's Doubt",
+      "words": 2850
+    },
+    {
+      "ch": 8,
+      "title": "The Stone's Whisper",
+      "words": 2700
+    },
+    {
+      "ch": 9,
+      "title": "The Citadel's Shadow",
+      "words": 3000
+    },
+    {
+      "ch": 10,
+      "title": "The Blue Dream",
+      "words": 2750
+    },
+    {
+      "ch": 11,
+      "title": "The Network Awakens",
+      "words": 2900
+    },
+    {
+      "ch": 12,
+      "title": "The Price of Water",
+      "words": 2800
+    },
+    {
+      "ch": 13,
+      "title": "The Heretic's Choice",
+      "words": 2950
+    },
+    {
+      "ch": 14,
+      "title": "Legs into Roots",
+      "words": 2700
+    },
+    {
+      "ch": 15,
+      "title": "The First Green Thread",
+      "words": 2850
+    },
+    {
+      "ch": 16,
+      "title": "A Different Kind of Wave",
+      "words": 2750
+    },
+    {
+      "ch": 17,
+      "title": "The Scavenger's Return",
+      "words": 2900
+    },
+    {
+      "ch": 18,
+      "title": "The Fracturing",
+      "words": 3000
+    },
+    {
+      "ch": 19,
+      "title": "The Gift of Poison",
+      "words": 2800
+    },
+    {
+      "ch": 20,
+      "title": "The Silt-Wort's Truth",
+      "words": 2650
+    },
+    {
+      "ch": 21,
+      "title": "The Long Way Round",
+      "words": 2750
+    },
+    {
+      "ch": 22,
+      "title": "The New Compass",
+      "words": 2900
+    },
+    {
+      "ch": 23,
+      "title": "Not a Destination",
+      "words": 2850
+    },
+    {
+      "ch": 24,
+      "title": "The Seep Begins",
+      "words": 3100
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a log entry from a Citadel archivist analyzing the 'myth' of the Silt-Wort and its threat to social stability.",
+      "Compose a traditional song or chant from the *Kethera*'s crew about a landmark that no longer exists.",
+      "Draft a message sent via the blue 'neural' network from one distant silt-schooner to another.",
+      "Describe a ritual performed by a different Exile community when they first encounter the blue stain."
+    ],
+    "technical": [
+      "Design a schematic for the *Kethera*'s stilt-walking mechanism and propulsion system.",
+      "Model the hypothetical biochemistry of the 'Silt-Wort,' explaining its metal-philic and water-purifying properties."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Ursula K. Le Guin",
+      "Octavia E. Butler",
+      "John M. Harrison",
+      "N. K. Jemisin"
+    ]
+  },
+  "cover_prompt": "A lone, weary figure wrapped in layered, sand-scoured robes walks across a vast, cracked plain of luminous, toxic silt that glows with a faint internal bioluminescence, their path illuminated by the ghostly light emanating from the fungal nodules and crystalline formations pushing up through the poisoned earth, their form both isolated and intrinsically connected to the whispering mycelial network thriving beneath the dust. The scene is set at the ambiguous moment between twilight and full night under a sky streaked with permanent dust veils and the first piercing stars, with spectral tendrils of memory and hope manifesting as faint, ethereal figures and shimmering root-like structures in the air around the walker, suggesting a living diaspora of spirits and ideas. In the atmospheric and mythic style of Zdzisław Beksiński's desolate landscapes and the luminous, biological detail of Ernst Haeckel's scientific illustrations, rendered with the textured, emotional brushwork of Anselm Kiefer. A book cover framing with a centered, monumental composition, viewed from a low, dramatic angle that emphasizes the figure's smallness against the immense, glowing plain and vast sky, creating a sense of epic, intimate journey. Cinematic, chiaroscuro lighting with pools of eerie, source-less bioluminescence from the silt, using a palette of desolate umbers, ashen grays, and toxic ochres contrasted with unexpected veins of deep viridian and ethereal, spectral blues. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
